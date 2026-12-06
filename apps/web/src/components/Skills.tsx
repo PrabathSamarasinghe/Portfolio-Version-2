@@ -13,7 +13,7 @@ export default function Skills() {
   const currentSkills = skills[activeCategory as keyof typeof skills];
 
   return (
-    <section id="skills" className="py-24 relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
+    <section id="skills" className="relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
       <div className="max-w-7xl mx-auto px-6">
         <div className="section-heading" ref={ref}>
           <h2>
@@ -78,7 +78,7 @@ export default function Skills() {
           <div className="mt-16 glass-card p-8">
             <h3 className="text-lg font-semibold text-highlight mb-6">{SkillsConsts.techStackOverview}</h3>
             <div className="flex flex-wrap gap-2">
-              {[...skills.languages, ...skills.frontend, ...skills.backend, ...skills.databases, ...skills.tools].map((skill, i) => (
+              {[...skills.languages, ...skills.ai, ...skills.frontend, ...skills.backend, ...skills.databases, ...skills.tools].map((skill, i) => (
                 <span key={`${skill.name}-${i}`} className="skill-badge">
                   {skill.name}
                 </span>

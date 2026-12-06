@@ -7,7 +7,7 @@ export default function Experience() {
   const { ref, isVisible } = useScrollAnimation();
 
   return (
-    <section id="experience" className="py-24 relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
+    <section id="experience" className="relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
       <div className="max-w-7xl mx-auto px-6">
         <div className="section-heading" ref={ref}>
           <h2>

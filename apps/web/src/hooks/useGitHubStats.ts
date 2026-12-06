@@ -75,6 +75,11 @@ export const useGitHubStats = () => {
       try {
         setLoading(true);
         const apiUrl = import.meta.env.VITE_API_URL;
+
+        if (!apiUrl) {
+          throw new Error('GitHub API is not configured');
+        }
+
         const response = await fetch(`${apiUrl}/api/github/stats`);
         
         if (!response.ok) {

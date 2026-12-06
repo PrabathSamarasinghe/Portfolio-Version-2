@@ -1,13 +1,58 @@
-import { Github, ExternalLink, ChevronRight } from 'lucide-react';
+import { useState } from 'react';
+import { Github, ExternalLink, ChevronRight, Code2 } from 'lucide-react';
 import { projects } from '../data/portfolio';
 import { useScrollAnimation } from '../hooks/useAnimations';
 import { ProjectConsts } from '../constants/constants';
+
+type Project = (typeof projects)[number];
+
+function ProjectVisual({ project }: { project: Project }) {
+  const [failed, setFailed] = useState(false);
+  const showImage = Boolean(project.image) && !failed;
+
+  return (
+    <div className="aspect-video overflow-hidden">
+      {showImage ? (
+        <img
+          src={project.image}
+          alt={project.title}
+          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+          loading="lazy"
+          onError={() => setFailed(true)}
+        />
+      ) : (
+        <div
+          className="relative w-full h-full flex flex-col items-center justify-center gap-4 p-8 transition-transform duration-500 group-hover:scale-105"
+          style={{
+            background:
+              'linear-gradient(135deg, var(--color-primary-light), var(--color-primary-lighter))',
+          }}
+        >
+          <div
+            className="absolute inset-0 opacity-[0.05]"
+            style={{
+              backgroundImage: `linear-gradient(var(--color-accent) 1px, transparent 1px), linear-gradient(90deg, var(--color-accent) 1px, transparent 1px)`,
+              backgroundSize: '36px 36px',
+            }}
+          />
+          <Code2 size={56} className="text-accent relative z-10" />
+          <span className="font-mono text-lg text-highlight text-center relative z-10">
+            {project.title}
+          </span>
+          <span className="text-xs text-secondary relative z-10">
+            {project.category}
+          </span>
+        </div>
+      )}
+    </div>
+  );
+}
 
 export default function Projects() {
   const { ref, isVisible } = useScrollAnimation();
 
   return (
-    <section id="projects" className="py-24 relative">
+    <section id="projects" className="relative">
       <div className="max-w-7xl mx-auto px-6">
         <div className="section-heading" ref={ref}>
           <h2>
@@ -24,16 +69,9 @@ export default function Projects() {
                 index % 2 === 1 ? 'lg:direction-rtl' : ''
               }`}
             >
-              {/* Project image */}
+              {/* Project visual */}
               <div className={`group relative overflow-hidden rounded-2xl border border-theme ${index % 2 === 1 ? 'lg:order-2' : ''}`}>
-                <div className="aspect-video overflow-hidden">
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                    loading="lazy"
-                  />
-                </div>
+                <ProjectVisual project={project} />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
                   <div className="flex gap-3">
                     {project.github && (
@@ -67,8 +105,16 @@ export default function Projects() {
 
               {/* Project details */}
               <div className={`space-y-4 ${index % 2 === 1 ? 'lg:order-1' : ''}`}>
-                <p className="font-mono text-accent text-sm">{ProjectConsts.featuredProject}</p>
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <p className="font-mono text-accent text-sm">{ProjectConsts.featuredProject}</p>
+                  {project.date && (
+                    <p className="font-mono text-xs text-secondary">{project.date}</p>
+                  )}
+                </div>
                 <h3 className="text-2xl font-bold text-highlight">{project.title}</h3>
+                {project.role && (
+                  <p className="text-xs text-secondary font-mono">{project.role}</p>
+                )}
                 <div className="glass-card p-5">
                   <p className="text-secondary leading-relaxed">{project.description}</p>
                 </div>

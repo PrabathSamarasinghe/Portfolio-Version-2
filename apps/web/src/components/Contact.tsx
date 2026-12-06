@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { Send, Mail, Phone, MapPin, Clock, CheckCircle, Github, Linkedin, Twitter } from 'lucide-react';
+import { Send, Mail, Phone, MapPin, Clock, CheckCircle, Github, Linkedin } from 'lucide-react';
 import { personalInfo } from '../data/portfolio';
 import { useScrollAnimation } from '../hooks/useAnimations';
 import { ContactConsts } from '../constants/constants';
@@ -11,13 +11,18 @@ export default function Contact() {
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
+    const subject = encodeURIComponent(formState.subject || 'Portfolio enquiry');
+    const body = encodeURIComponent(
+      `${formState.message}\n\n— ${formState.name}\n${formState.email}`
+    );
+    window.location.href = `mailto:${personalInfo.email}?subject=${subject}&body=${body}`;
     setSubmitted(true);
-    setTimeout(() => setSubmitted(false), 3000);
+    setTimeout(() => setSubmitted(false), 6000);
     setFormState({ name: '', email: '', subject: '', message: '' });
   };
 
   return (
-    <section id="contact" className="py-24 relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
+    <section id="contact" className="relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
       <div className="max-w-7xl mx-auto px-6">
         <div className="section-heading" ref={ref}>
           <h2>
@@ -101,8 +106,8 @@ export default function Contact() {
               <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" className="p-3 rounded-lg border border-theme text-secondary hover:text-accent hover:border-accent transition-all" aria-label={ContactConsts.socialLinks.linkedin}>
                 <Linkedin size={20} />
               </a>
-              <a href={personalInfo.twitter} target="_blank" rel="noopener noreferrer" className="p-3 rounded-lg border border-theme text-secondary hover:text-accent hover:border-accent transition-all" aria-label={ContactConsts.socialLinks.twitter}>
-                <Twitter size={20} />
+              <a href={`mailto:${personalInfo.email}`} className="p-3 rounded-lg border border-theme text-secondary hover:text-accent hover:border-accent transition-all" aria-label={ContactConsts.socialLinks.email}>
+                <Mail size={20} />
               </a>
             </div>
           </div>
