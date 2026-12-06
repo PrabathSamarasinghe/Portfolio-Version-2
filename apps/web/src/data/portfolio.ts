@@ -104,7 +104,7 @@ export const projects = [
     title: 'SkySight',
     description:
       'A multimodal deep learning framework that detects people reliably in bad weather and low light, combining weather-enhanced RGB imagery with thermal infrared input and a YOLO-based detector.',
-    image: '',
+    image: '/projects/skysight.png',
     tech: ['Python', 'Deep Learning', 'YOLO', 'Computer Vision', 'TensorRT', 'TensorFlow Lite'],
     github: '',
     demo: '',
@@ -124,7 +124,7 @@ export const projects = [
     title: 'Tea Factory Management Platform',
     description:
       'A platform for a tea-leaf factory split into 10 microservices behind an API gateway, covering face-verified attendance, lorry trips and leaf weighing, double-entry accounting, inventory and live monitoring.',
-    image: '',
+    image: '/projects/tea-factory.png',
     tech: [
       'NestJS',
       'TypeScript',
@@ -153,7 +153,7 @@ export const projects = [
     title: 'Library Management System',
     description:
       'A full-stack system built with microservices and micro-frontends: an API gateway in front of book, borrowing and user services, with four Single-SPA micro-frontends and AWS Cognito authentication.',
-    image: '',
+    image: '/projects/library-management.png',
     tech: [
       'Single-SPA',
       'React',
@@ -184,7 +184,7 @@ export const projects = [
     title: 'NextSalesApp',
     description:
       'A business management system that handles PDF invoices, sales charts, customer records and stock tracking with low-stock alerts, plus scheduled email reports.',
-    image: '',
+    image: '/projects/nextsalesapp.png',
     tech: ['Next.js', 'MongoDB', 'Tailwind CSS', 'JWT', 'Nodemailer', 'Vercel'],
     github: 'https://github.com/PrabathSamarasinghe/NextSalesApp.git',
     demo: '',
@@ -204,7 +204,7 @@ export const projects = [
     title: 'HireLanka',
     description:
       'A vehicle booking platform built on the MERN stack with role-based access, vehicle and booking CRUD, and an admin analytics dashboard powered by Chart.js.',
-    image: '',
+    image: '/projects/hirelanka.png',
     tech: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Chart.js', 'JWT', 'Cloudinary'],
     github: 'https://github.com/Pamudu2002/Quick-Tour.git',
     demo: '',
@@ -224,7 +224,7 @@ export const projects = [
     title: 'Spirit11',
     description:
       'A cricket player auction web application built as a group project, with a chatbot, an admin panel and secure authentication. Users participate in player auctions while admins manage the platform and users efficiently.',
-    image: '',
+    image: '/projects/spirit11.png',
     tech: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Chatbot'],
     github: '',
     demo: '',
@@ -244,7 +244,7 @@ export const projects = [
     title: 'DewTea',
     description:
       'A tea-selling e-commerce platform built on the MERN stack, with email notifications for admin site changes, product updates and additions. Users can add items to a wishlist, track orders and receive status updates, while admins manage users and view sales reports.',
-    image: '',
+    image: '/projects/dewtea.png',
     tech: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Nodemailer'],
     github: '',
     demo: '',
@@ -264,7 +264,7 @@ export const projects = [
     title: 'E-commerce Platform',
     description:
       'An e-commerce platform where I built the front-end and back-end features for the cart summary, product page and checkout, integrating the cart system and handling order processing for a seamless purchase experience.',
-    image: '',
+    image: '/projects/ecommerce-platform.png',
     tech: ['Next.js', 'MySQL', 'REST API'],
     github: '',
     demo: '',
