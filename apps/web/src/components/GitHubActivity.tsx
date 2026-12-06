@@ -68,7 +68,7 @@ export default function GitHubActivity() {
 
           <div className="grid lg:grid-cols-3 gap-8">
             {/* Contribution graph */}
-            <div className={`lg:col-span-2 glass-card p-6 transition-opacity ${loading ? 'animate-pulse opacity-50' : 'opacity-100'}`}>
+            <div className={`min-w-0 lg:col-span-2 glass-card p-6 transition-opacity ${loading ? 'animate-pulse opacity-50' : 'opacity-100'}`}>
               <div className="flex items-center justify-between mb-4">
                 <h3 className="font-semibold text-highlight flex items-center gap-2">
                   <Github size={18} className="text-accent" />
@@ -76,7 +76,7 @@ export default function GitHubActivity() {
                 </h3>
                 <span className="text-xs text-secondary font-mono">{GitHubActivityConsts.last12Months}</span>
               </div>
-              <div className="overflow-x-auto pb-2">
+              <div className="overflow-x-auto pb-2 max-w-full">
                 <div className="flex gap-[3px] min-w-[720px]">
                   {githubStats.contributionData.map((week, wi) => (
                     <div key={wi} className="flex flex-col gap-[3px]">
@@ -105,7 +105,7 @@ export default function GitHubActivity() {
             </div>
 
             {/* Language distribution */}
-            <div className={`glass-card p-6 transition-opacity ${loading ? 'animate-pulse opacity-50' : 'opacity-100'}`}>
+            <div className={`min-w-0 glass-card p-6 transition-opacity ${loading ? 'animate-pulse opacity-50' : 'opacity-100'}`}>
               <h3 className="font-semibold text-highlight mb-4">{GitHubActivityConsts.topLanguages}</h3>
               <div className="space-y-4">
                 {githubStats.topLanguages.map(lang => (

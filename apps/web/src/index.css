@@ -219,23 +219,37 @@
   .section-heading {
     display: flex;
     align-items: center;
-    gap: 16px;
-    margin-bottom: 48px;
+    gap: 12px;
+    margin-bottom: 32px;
   }
 
   .section-heading h2 {
-    font-size: 28px;
+    font-size: 22px;
     font-weight: 700;
+    line-height: 1.25;
     color: var(--color-text-highlight);
-    white-space: nowrap;
   }
 
   .section-heading::after {
     content: '';
     display: block;
+    flex: 1 1 auto;
     height: 1px;
-    width: 300px;
+    min-width: 24px;
+    max-width: 300px;
     background: var(--color-border);
+  }
+
+  @media (min-width: 640px) {
+    .section-heading {
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+
+    .section-heading h2 {
+      font-size: 28px;
+      white-space: nowrap;
+    }
   }
 
   .section-number {
