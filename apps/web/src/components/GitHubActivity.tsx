@@ -10,7 +10,7 @@ export default function GitHubActivity() {
 
   if (error && !githubStats.totalRepos) {
     return (
-      <section id="github" className="py-24 relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
+      <section id="github" className="relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
         <div className="max-w-7xl mx-auto px-6">
           <div className="section-heading" ref={ref}>
             <h2>
@@ -40,7 +40,7 @@ export default function GitHubActivity() {
   }
 
   return (
-    <section id="github" className="py-24 relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
+    <section id="github" className="relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
       <div className="max-w-7xl mx-auto px-6">
         <div className="section-heading" ref={ref}>
           <h2>

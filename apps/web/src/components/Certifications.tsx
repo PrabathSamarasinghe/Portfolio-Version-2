@@ -9,7 +9,7 @@ export default function Certifications() {
   const { ref, isVisible } = useScrollAnimation();
 
   return (
-    <section className="py-24 relative">
+    <section className="relative">
       <div className="max-w-7xl mx-auto px-6">
         <div className="section-heading" ref={ref}>
           <h2>

@@ -22,7 +22,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
+    <section id="contact" className="relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
       <div className="max-w-7xl mx-auto px-6">
         <div className="section-heading" ref={ref}>
           <h2>
