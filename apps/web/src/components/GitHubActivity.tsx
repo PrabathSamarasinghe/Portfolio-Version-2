@@ -2,6 +2,7 @@ import { Github, GitCommitVertical as GitCommit, Star, FolderGit2, Flame } from 
 import { useGitHubStats } from '../hooks/useGitHubStats';
 import { useScrollAnimation } from '../hooks/useAnimations';
 import { GitHubActivityConsts } from '../constants/constants';
+import { personalInfo } from '../data/portfolio';
 
 export default function GitHubActivity() {
   const { ref, isVisible } = useScrollAnimation();
@@ -13,11 +14,26 @@ export default function GitHubActivity() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="section-heading" ref={ref}>
             <h2>
-              <span className="section-number">06.</span>
-              GitHub & Coding Activity
+              <span className="section-number">07.</span>
+              {GitHubActivityConsts.githubActivity}
             </h2>
           </div>
-          <div className="text-center text-red-500 py-12">Error loading GitHub stats: {error}</div>
+          <div className="glass-card p-10 text-center max-w-2xl mx-auto">
+            <Github size={40} className="text-accent mx-auto mb-4" />
+            <h3 className="text-lg font-semibold text-highlight mb-2">
+              {GitHubActivityConsts.unavailable}
+            </h3>
+            <p className="text-secondary text-sm mb-6">{GitHubActivityConsts.unavailableHint}</p>
+            <a
+              href={personalInfo.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-filled justify-center"
+            >
+              <Github size={16} />
+              {GitHubActivityConsts.viewProfile}
+            </a>
+          </div>
         </div>
       </section>
     );
@@ -28,7 +44,7 @@ export default function GitHubActivity() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="section-heading" ref={ref}>
           <h2>
-            <span className="section-number">06.</span>
+            <span className="section-number">07.</span>
             {GitHubActivityConsts.githubActivity}
           </h2>
         </div>

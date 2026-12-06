@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prabhath Samarasinghe — CV</title>
+    <meta name="description" content="Curriculum Vitae of Prabhath Samarasinghe, Computer Science & Engineering undergraduate at the University of Moratuwa." />
+    <style>
+      :root {
+        --ink: #14213d;
+        --muted: #55617a;
+        --accent: #0a7967;
+        --line: #dbe2ea;
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        color: var(--ink);
+        line-height: 1.5;
+        background: #eef1f5;
+        padding: 24px;
+      }
+      .page {
+        max-width: 820px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 48px 52px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+      }
+      header { border-bottom: 3px solid var(--accent); padding-bottom: 18px; margin-bottom: 22px; }
+      h1 { font-size: 30px; letter-spacing: 0.5px; }
+      .subtitle { color: var(--accent); font-weight: 600; margin-top: 4px; }
+      .contact { margin-top: 10px; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 18px; }
+      .contact a { color: var(--muted); text-decoration: none; }
+      .contact a:hover { color: var(--accent); }
+      h2 {
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 1.4px;
+        color: var(--accent);
+        margin: 26px 0 12px;
+        padding-bottom: 5px;
+        border-bottom: 1px solid var(--line);
+      }
+      p, li { font-size: 13.5px; }
+      ul { padding-left: 18px; }
+      li { margin-bottom: 5px; }
+      .row { display: flex; justify-content: space-between; gap: 16px; }
+      .row .left { font-weight: 600; }
+      .row .right { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
+      .item { margin-bottom: 14px; }
+      .item .meta { color: var(--muted); font-size: 12.5px; margin-bottom: 4px; }
+      .tags { color: var(--muted); font-size: 12px; font-style: italic; }
+      .grid { display: grid; grid-template-columns: 150px 1fr; gap: 2px 16px; font-size: 13px; }
+      .grid .k { font-weight: 600; color: var(--ink); }
+      .grid .v { color: var(--muted); }
+      .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; }
+      .toolbar { max-width: 820px; margin: 0 auto 14px; text-align: right; }
+      .toolbar button {
+        background: var(--accent); color: #fff; border: 0; border-radius: 6px;
+        padding: 9px 16px; font-size: 13px; font-weight: 600; cursor: pointer;
+      }
+      @media print {
+        body { background: #fff; padding: 0; }
+        .page { box-shadow: none; padding: 0 24px; max-width: none; }
+        .toolbar { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <button onclick="window.print()">Print / Save as PDF</button>
+    </div>
+    <main class="page">
+      <header>
+        <h1>PRABHATH SAMARASINGHE</h1>
+        <div class="subtitle">Computer Science &amp; Engineering Undergraduate</div>
+        <div class="contact">
+          <a href="tel:+94702254204">+94 70 225 4204</a>
+          <a href="mailto:prabhaths2001@gmail.com">prabhaths2001@gmail.com</a>
+          <span>Horana, Sri Lanka</span>
+          <a href="https://github.com/PrabathSamarasinghe" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/prabathsamarasinghe/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://prabhath.pages.dev/" target="_blank" rel="noopener">Portfolio</a>
+        </div>
+      </header>
+
+      <h2>Summary</h2>
+      <p>
+        Final-year Computer Science and Engineering student at the University of Moratuwa (GPA 3.67/4.0).
+        Spent six months as an intern working on micro-frontend and microservice applications, with
+        computer vision research on the side, including a paper on small-object detection in UAV imagery.
+      </p>
+
+      <h2>Education</h2>
+      <div class="item">
+        <div class="row">
+          <span class="left">University of Moratuwa</span>
+          <span class="right">Feb 2023 – Present</span>
+        </div>
+        <div class="meta">B.Sc. Eng. (Hons) in Computer Science &amp; Engineering — Current GPA: 3.67/4.0</div>
+      </div>
+      <div class="item">
+        <div class="row">
+          <span class="left">Trinity College Kandy</span>
+          <span class="right">2012 – 2021</span>
+        </div>
+        <div class="meta">GCE A/L 2021: 3 A’s · Z-Score 2.2257 · Island Rank 425 · District Rank 21</div>
+        <div class="meta">GCE O/L 2017: 7 A’s, 1 B, 1 S</div>
+      </div>
+
+      <h2>Research &amp; Achievements</h2>
+      <ul>
+        <li>Paper accepted at ICATC 2026: “MERLIN-YOLO: A Parameter-Efficient Small-Object Detector for UAV Imagery”, International Conference on Advances in Technology and Computing, University of Kelaniya.</li>
+        <li>2nd Runners-Up, SDG Youth Challenge 2026: Team SkySight, ICBI, University of Kelaniya.</li>
+        <li>Top 10, SpiritX 2025: Team CodeMasters, MoraSpirit 360, University of Moratuwa.</li>
+        <li>Finalist, DevQuest, CODEFEST 2024: Tertiary Category, SLIIT.</li>
+        <li>Best Pillar Member Award: MoraSpirit Special Projects, December 2024.</li>
+        <li>Ballerina Coding Challenge: IEEE Student Branch &amp; WSO2, Sep – Nov 2024.</li>
+      </ul>
+
+      <h2>Professional Experience</h2>
+      <div class="item">
+        <div class="row">
+          <span class="left">Software Engineering Intern — GTN Tech (ESS Team)</span>
+          <span class="right">Nov 2025 – May 2026</span>
+        </div>
+        <ul>
+          <li>Worked on micro-frontends and microservices for enterprise applications in the ESS team.</li>
+          <li>Wrote APIs and database integrations, and used AWS services including Lambda.</li>
+          <li>Took part in an agile team and used Cursor AI as part of the day-to-day workflow.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row">
+          <span class="left">Software Developer (Part-Time) — WIWIS AI (Startup)</span>
+          <span class="right">Feb 2025 – Jun 2025</span>
+        </div>
+        <ul>
+          <li>Built full-stack web applications with other developers, focusing on responsive layouts and page performance.</li>
+          <li>Reviewed code and followed the team’s development standards.</li>
+        </ul>
+      </div>
+
+      <h2>Technical Skills</h2>
+      <div class="grid">
+        <span class="k">AI &amp; ML</span>
+        <span class="v">Deep Learning, Computer Vision, YOLO, PyTorch, TensorRT, TFLite, Quantization</span>
+        <span class="k">Languages</span>
+        <span class="v">Python, TypeScript, JavaScript, Java, C, C++, SQL</span>
+        <span class="k">Frontend</span>
+        <span class="v">React, Next.js, Single-SPA, HTML5, CSS3, Material UI, Tailwind CSS</span>
+        <span class="k">Backend</span>
+        <span class="v">Node.js, Express.js, NestJS, Spring Boot, GraphQL, Apollo Server, REST, Ballerina</span>
+        <span class="k">Databases</span>
+        <span class="v">PostgreSQL, MongoDB, MySQL, Prisma ORM, Supabase</span>
+        <span class="k">Cloud &amp; Tools</span>
+        <span class="v">AWS (Cognito, S3, API Gateway, Lambda, CloudWatch), Terraform, CI/CD, Git, GitLab, Jest, Postman, Jira, Cursor AI</span>
+        <span class="k">Spoken</span>
+        <span class="v">Sinhala (Native), English (Advanced)</span>
+      </div>
+
+      <h2>Projects</h2>
+      <div class="item">
+        <div class="row">
+          <span class="left">SkySight — Final Year Project</span>
+          <span class="right">Aug 2026 – Present</span>
+        </div>
+        <div class="meta">Python, Deep Learning, YOLO, Computer Vision, TensorRT, TensorFlow Lite · Group</div>
+        <ul>
+          <li>Designing a multimodal deep learning framework to detect people reliably in bad weather and low light.</li>
+          <li>Feature enhancement for weather-degraded RGB images, combined with thermal infrared input and a YOLO-based detector.</li>
+          <li>Synthetic weather augmentation, small-object detection, quantization and edge deployment for real-time offline detection.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row">
+          <span class="left">Tea Factory Management Platform</span>
+          <span class="right">Mar 2026 – Present</span>
+        </div>
+        <div class="meta">NestJS, TypeScript, Prisma, Supabase PostgreSQL, Redis, React Native, GitHub Actions, PySide6 · Individual</div>
+        <ul>
+          <li>A platform for a tea-leaf factory split into 10 microservices behind an API gateway: face-verified attendance, lorry trips and leaf weighing, double-entry accounting, inventory and live monitoring.</li>
+          <li>JWT auth, role-based access control, maker-checker approvals, field-level encryption and audit logs; events go through an outbox pattern.</li>
+          <li>pnpm/Turborepo monorepo with a Prisma schema per service on Supabase PostgreSQL; CI with CodeQL and dependency scanning.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row">
+          <span class="left">Library Management System</span>
+          <span class="right">Jun 2026 – Present</span>
+        </div>
+        <div class="meta">Single-SPA, React, TypeScript, GraphQL, Node.js, Express.js, Apollo Server, Prisma ORM, AWS Cognito, Jest · Individual</div>
+        <ul>
+          <li>Full-stack system using microservices and micro-frontends: an API gateway in front of book, borrowing and user services.</li>
+          <li>Four Single-SPA micro-frontends (admin, librarian, member, login), with sign-in handled by AWS Cognito.</li>
+          <li>GraphQL and Prisma for data access, with Jest tests.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row">
+          <span class="left">NextSalesApp — Business Management System</span>
+          <span class="right">Dec 2025</span>
+        </div>
+        <div class="meta">Next.js, MongoDB, Tailwind, JWT, Nodemailer, Vercel · Individual</div>
+        <ul>
+          <li>Handles PDF invoices, sales charts, customer records and stock tracking with low-stock alerts.</li>
+          <li>Sends scheduled email reports through Nodemailer; access is protected with JWT and cookies.</li>
+          <li>Now moving the backend to Spring Boot and PostgreSQL.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row">
+          <span class="left">HireLanka — Vehicle Booking Platform</span>
+          <span class="right">Apr 2025</span>
+        </div>
+        <div class="meta">MERN stack, Chart.js, JWT, Cloudinary · Group</div>
+        <ul>
+          <li>Built role-based access with JWT and cookies, vehicle and booking CRUD, and an admin analytics page using Chart.js.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row">
+          <span class="left">Spirit11 — Cricket Player Auction Platform</span>
+          <span class="right">Apr 2025</span>
+        </div>
+        <div class="meta">MongoDB, Express.js, React, Node.js · Group</div>
+        <ul>
+          <li>Player auction web application with a chatbot, an admin panel and secure authentication.</li>
+          <li>Users participate in player auctions while admins manage the platform and users efficiently.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row">
+          <span class="left">DewTea — Tea E-commerce Platform</span>
+          <span class="right">Feb 2025</span>
+        </div>
+        <div class="meta">MongoDB, Express.js, React, Node.js, Nodemailer · Individual</div>
+        <ul>
+          <li>Tea-selling platform with email notifications for admin changes, product updates and additions.</li>
+          <li>Wishlist, order tracking and status updates; admin user management and sales reports with item counts and revenue.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row">
+          <span class="left">E-commerce Platform — Cart &amp; Checkout</span>
+          <span class="right">Oct 2024</span>
+        </div>
+        <div class="meta">Next.js, MySQL, REST API · Individual</div>
+        <ul>
+          <li>Developed front-end and back-end features for cart summary, product page and checkout.</li>
+          <li>Integrated the cart system, handled user interactions and backend order processing for a seamless purchase experience.</li>
+        </ul>
+      </div>
+
+      <h2>Leadership &amp; Activities</h2>
+      <ul>
+        <li>Student Representative, Dept. of Computer Science &amp; Engineering — Jan 2025 – May 2026</li>
+        <li>Special Projects Pillar Member, MoraSpirit — 2024 – 2026</li>
+        <li>Logistics Committee Leader, SLIoT Challenge 2025; Logistics Committee Member, CSE 40 (2025)</li>
+        <li>Academic Pillar Member, ENIGMA 2024</li>
+        <li>Event committees: CSE Hit the Grounds (2024, 2026), Mavisuru 2024 (also a performer), MoraXtream 9.0 and IEEE Xtream 18.0 (publicity)</li>
+      </ul>
+
+      <h2>References</h2>
+      <div class="two-col">
+        <div>
+          <div class="left">Dr. Kutila Gunasekara</div>
+          <div class="meta">Senior Lecturer, Dept. of CSE, University of Moratuwa</div>
+          <div class="meta">kutila@cse.mrt.ac.lk · +94 77 142 3877</div>
+        </div>
+        <div>
+          <div class="left">Prof. Dulani Meedeniya</div>
+          <div class="meta">Professor, Dept. of CSE, University of Moratuwa</div>
+          <div class="meta">dulanim@cse.mrt.ac.lk · +94 71 393 5801</div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

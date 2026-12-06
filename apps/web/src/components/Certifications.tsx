@@ -1,5 +1,5 @@
-import { Award, Trophy, Mic, Star, BookOpen, Flag } from 'lucide-react';
-import { certifications, achievements } from '../data/portfolio';
+import { Award, Trophy, Mic, Star, BookOpen, Flag, GraduationCap } from 'lucide-react';
+import { education, achievements } from '../data/portfolio';
 import { useScrollAnimation } from '../hooks/useAnimations';
 import { CertificationsConsts } from '../constants/constants';
 
@@ -19,23 +19,24 @@ export default function Certifications() {
         </div>
 
         <div className={`grid lg:grid-cols-2 gap-12 fade-in ${isVisible ? 'visible' : ''}`}>
-          {/* Certifications */}
+          {/* Education */}
           <div>
             <h3 className="text-lg font-semibold text-highlight mb-6 flex items-center gap-2">
-              <Award size={20} className="text-accent" />
+              <GraduationCap size={20} className="text-accent" />
               {CertificationsConsts.certifications}
             </h3>
             <div className="space-y-4">
-              {certifications.map((cert, index) => (
-                <div key={index} className="glass-card p-5 flex items-center gap-4">
+              {education.map((edu, index) => (
+                <div key={index} className="glass-card p-5 flex items-start gap-4">
                   <div className="w-14 h-14 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center shrink-0">
-                    <span className="font-mono text-sm font-bold text-accent">{cert.badge}</span>
+                    <span className="font-mono text-sm font-bold text-accent">{edu.badge}</span>
                   </div>
                   <div className="flex-1 min-w-0">
-                    <h4 className="font-semibold text-highlight text-sm truncate">{cert.title}</h4>
-                    <p className="text-secondary text-xs mt-0.5">{cert.issuer}</p>
+                    <h4 className="font-semibold text-highlight text-sm">{edu.institution}</h4>
+                    <p className="text-secondary text-xs mt-1">{edu.qualification}</p>
+                    <p className="text-secondary/80 text-xs mt-1">{edu.detail}</p>
                   </div>
-                  <span className="font-mono text-xs text-accent shrink-0">{cert.year}</span>
+                  <span className="font-mono text-xs text-accent shrink-0 text-right">{edu.period}</span>
                 </div>
               ))}
             </div>

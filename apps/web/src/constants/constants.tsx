@@ -7,16 +7,17 @@ export const NavigationConsts = {
         { label: 'Skills', href: '#skills' },
         { label: 'Projects', href: '#projects' },
         { label: 'Experience', href: '#experience' },
+        { label: 'Leadership', href: '#leadership' },
         { label: 'GitHub', href: '#github' },
         { label: 'Contact', href: '#contact' },
     ],
-    sectionIds: ['hero', 'about', 'skills', 'projects', 'experience', 'github', 'contact']
+    sectionIds: ['hero', 'about', 'skills', 'projects', 'experience', 'leadership', 'github', 'contact']
 }
 
 export const HeroConsts = {
     helloWorld: 'hello_world',
     viewProjects: 'View Projects',
-    downloadCV: 'Download CV',
+    downloadCV: 'View CV',
     contactMe: 'Contact Me',
     aboutFile: 'about.ts',
 }
@@ -26,10 +27,11 @@ export const SkillsConsts = {
     techStackOverview: 'Tech Stack Overview',
     categories: [
       { key: 'languages', label: 'Languages', icon: '{ }' },
+      { key: 'ai', label: 'AI & ML', icon: 'AI' },
       { key: 'frontend', label: 'Frontend', icon: '</>' },
       { key: 'backend', label: 'Backend', icon: 'API' },
       { key: 'databases', label: 'Databases', icon: 'DB' },
-      { key: 'tools', label: 'Tools & DevOps', icon: '$_' },
+      { key: 'tools', label: 'Cloud & Tools', icon: '$_' },
     ]
 }
 
@@ -44,9 +46,14 @@ export const ExperienceConsts = {
 }
 
 export const CertificationsConsts = {
-    certifications: 'Certifications',
-    certificationAndAchievements: ' Certifications & Achievements',
+    certifications: 'Education',
+    certificationAndAchievements: ' Education & Achievements',
     achievements: "Achievements"
+}
+
+export const LeadershipConsts = {
+    leadership: 'Leadership & Activities',
+    leadershipAndActivities: 'Leadership & Activities',
 }
 
 export const GitHubActivityConsts = {
@@ -55,6 +62,8 @@ export const GitHubActivityConsts = {
     topLanguages: 'Top Languages',
     last12Months: 'Last 12 months',
     viewProfile: "View GitHub Profile",
+    unavailable: "Live GitHub stats are temporarily unavailable.",
+    unavailableHint: "You can still explore my repositories, contributions and open-source work directly on GitHub.",
     less: "Less",
     more: "More",
     contributionColors: ['#161b22', '#0e4429', '#006d32', '#26a641', '#39d353']
@@ -71,8 +80,8 @@ export const ContactConsts = {
         timezone: 'Timezone',
     },
     statusBadge: 'Freelance Available',
-    formTitle: 'Message Sent!',
-    formSuccessMessage: 'Thank you for reaching out. I\'ll get back to you soon.',
+    formTitle: 'Opening your email app',
+    formSuccessMessage: 'If nothing opened, email me directly at prabhaths2001@gmail.com.',
     formFields: {
         name: 'Name',
         namePlaceholder: 'Your name',
@@ -87,6 +96,6 @@ export const ContactConsts = {
     socialLinks: {
         github: 'GitHub',
         linkedin: 'LinkedIn',
-        twitter: 'Twitter',
+        email: 'Email',
     },
 }

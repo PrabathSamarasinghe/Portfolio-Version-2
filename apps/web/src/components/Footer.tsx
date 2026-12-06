@@ -1,4 +1,4 @@
-import { Terminal, Github, Linkedin, Twitter, Heart } from 'lucide-react';
+import { Terminal, Github, Linkedin, Mail, Heart } from 'lucide-react';
 import { personalInfo } from '../data/portfolio';
 
 const footerLinks = [
@@ -18,10 +18,11 @@ export default function Footer() {
           <div className="space-y-3">
             <a href="#hero" className="flex items-center gap-2">
               <Terminal size={20} className="text-accent" />
-              <span className="font-mono text-lg font-bold text-highlight">alex.dev</span>
+              <span className="font-mono text-lg font-bold text-highlight">prabhath.dev</span>
             </a>
             <p className="text-secondary text-sm leading-relaxed max-w-xs">
-              Building scalable, modern software with clean architecture and efficient performance.
+              Full-stack engineer and computer vision researcher building scalable, modern software
+              with clean architecture and efficient performance.
             </p>
           </div>
 
@@ -65,8 +66,8 @@ export default function Footer() {
             <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" className="text-secondary hover:text-accent transition-colors" aria-label="LinkedIn">
               <Linkedin size={18} />
             </a>
-            <a href={personalInfo.twitter} target="_blank" rel="noopener noreferrer" className="text-secondary hover:text-accent transition-colors" aria-label="Twitter">
-              <Twitter size={18} />
+            <a href={`mailto:${personalInfo.email}`} className="text-secondary hover:text-accent transition-colors" aria-label="Email">
+              <Mail size={18} />
             </a>
           </div>
         </div>

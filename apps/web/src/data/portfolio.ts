@@ -3,227 +3,418 @@ export const personalInfo = {
   firstName: 'Prabhath',
   lastName: 'Samarasinghe',
   titles: [
-    'Software Engineering Undergraduate',
+    'Computer Science & Engineering Undergraduate',
     'Full Stack Developer',
-    'Backend Developer',
+    'AI & Computer Vision Researcher',
     'Cloud & DevOps Enthusiast',
   ],
   tagline:
-    'I build scalable, modern, and user-focused software applications with clean architecture, automation, and efficient system design.',
+    'Final-year Computer Science & Engineering undergraduate at the University of Moratuwa. I build scalable full-stack systems, microservices and computer vision solutions with clean architecture and a focus on performance.',
   email: 'prabhaths2001@gmail.com',
   phone: '+94 70 225 4204',
-  location: 'Sri Lanka',
+  location: 'Horana, Sri Lanka',
   timezone: 'IST (UTC+5:30)',
-  availability: 'Open to internships and opportunities',
-  freelance: true,
+  availability: 'Open to software engineering opportunities',
+  freelance: false,
   github: 'https://github.com/PrabathSamarasinghe',
-  linkedin: 'https://linkedin.com/in/prabhaths2001',
-  twitter: 'https://twitter.com/prabhaths2001',
-  leetcode: 'https://leetcode.com/prabhaths2001',
+  linkedin: 'https://www.linkedin.com/in/prabathsamarasinghe/',
+  portfolio: 'https://prabhath.pages.dev/',
 };
 
 export const aboutData = {
-  bio: `I'm a passionate software engineering undergraduate who enjoys building scalable applications, backend systems, and cloud-native solutions. My interest in technology started with curiosity about how systems work behind the scenes, and it has grown into a strong passion for software architecture, automation, and problem-solving.`,
+  bio: `I'm a final-year Computer Science & Engineering student at the University of Moratuwa with a strong interest in full-stack engineering, distributed systems and applied computer vision. During my six-month internship at GTN Tech I worked on micro-frontend and microservice applications, building APIs and cloud integrations on AWS.`,
 
-  bio2: `I enjoy working across the full stack, from creating intuitive frontend interfaces to designing robust backend services and CI/CD pipelines. I focus on writing clean, maintainable code and continuously learning modern technologies such as cloud platforms, distributed systems, DevOps practices, and scalable system design.`,
+  bio2: `Alongside engineering, I do computer vision research and have a paper on small-object detection in UAV imagery accepted at ICATC 2026. I enjoy working across the stack — from intuitive React interfaces to NestJS/Node services, databases and CI/CD — and I care about clean, maintainable code and systems that perform well under real-world constraints.`,
 
   education: {
-    degree: 'B.Sc. in Software Engineering',
-    school: 'University',
-    year: 'Expected Graduation',
-    gpa: 'N/A',
+    degree: 'B.Sc. Eng. (Hons) in Computer Science & Engineering',
+    school: 'University of Moratuwa',
+    year: 'Feb 2023 – Present',
+    gpa: '3.67 / 4.0',
   },
 
   interests: [
     'Distributed Systems',
-    'Cloud Computing',
-    'DevOps & CI/CD',
-    'Backend Engineering',
-    'System Design',
+    'Computer Vision',
+    'Microservices & Micro-frontends',
+    'Cloud & CI/CD',
+    'Edge AI',
   ],
 };
 
 export const skills = {
   languages: [
-    { name: 'JavaScript', level: 90 },
-    { name: 'TypeScript', level: 85 },
+    { name: 'TypeScript', level: 90 },
+    { name: 'Python', level: 88 },
+    { name: 'JavaScript', level: 88 },
     { name: 'Java', level: 82 },
-    { name: 'Python', level: 75 },
     { name: 'SQL', level: 82 },
-    { name: 'C++', level: 70 },
+    { name: 'C++', level: 72 },
+    { name: 'C', level: 72 },
+  ],
+  ai: [
+    { name: 'Deep Learning', level: 85 },
+    { name: 'Computer Vision', level: 85 },
+    { name: 'YOLO', level: 85 },
+    { name: 'PyTorch', level: 80 },
+    { name: 'TensorRT', level: 75 },
+    { name: 'TensorFlow Lite', level: 75 },
+    { name: 'Quantization', level: 72 },
   ],
   frontend: [
-    { name: 'React', level: 88 },
+    { name: 'React', level: 90 },
     { name: 'Next.js', level: 85 },
     { name: 'Tailwind CSS', level: 90 },
-    { name: 'HTML5/CSS3', level: 92 },
-    { name: 'Redux', level: 75 },
+    { name: 'HTML5 / CSS3', level: 92 },
+    { name: 'Single-SPA', level: 78 },
+    { name: 'Material UI', level: 80 },
   ],
   backend: [
     { name: 'Node.js', level: 88 },
-    { name: 'Express.js', level: 85 },
-    { name: 'Spring Boot', level: 78 },
+    { name: 'Express.js', level: 86 },
+    { name: 'NestJS', level: 82 },
     { name: 'REST APIs', level: 90 },
-    { name: 'GraphQL', level: 70 },
+    { name: 'GraphQL / Apollo', level: 78 },
+    { name: 'Spring Boot', level: 76 },
+    { name: 'Ballerina', level: 70 },
   ],
   databases: [
-    { name: 'PostgreSQL', level: 82 },
+    { name: 'PostgreSQL', level: 85 },
+    { name: 'Prisma ORM', level: 84 },
     { name: 'MongoDB', level: 80 },
-    { name: 'MySQL', level: 84 },
-    { name: 'Firebase', level: 75 },
-    { name: 'Redis', level: 68 },
+    { name: 'MySQL', level: 82 },
+    { name: 'Supabase', level: 80 },
+    { name: 'Redis', level: 70 },
   ],
-
   tools: [
-    { name: 'Git', level: 92 },
-    { name: 'Docker', level: 82 },
-    { name: 'Linux', level: 85 },
-    { name: 'CI/CD', level: 82 },
+    { name: 'Git & GitLab', level: 92 },
+    { name: 'AWS (Cognito, S3, Lambda)', level: 82 },
+    { name: 'CI/CD', level: 84 },
     { name: 'Terraform', level: 72 },
-    { name: 'AWS', level: 70 },
-    { name: 'Kafka', level: 60 },
+    { name: 'Jest', level: 82 },
     { name: 'Postman', level: 88 },
+    { name: 'Cursor AI', level: 85 },
   ],
 };
 
 export const projects = [
   {
-    title: 'CloudSync Platform',
-    description: 'A real-time collaborative workspace platform supporting 10K+ concurrent users with WebSocket-based sync engine and conflict-free replicated data types (CRDTs).',
-    image: 'https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=800',
-    tech: ['React', 'Node.js', 'WebSocket', 'Redis', 'PostgreSQL', 'AWS'],
-    github: 'https://github.com/alexchen/cloudsync',
-    demo: 'https://cloudsync.dev',
-    features: ['Real-time collaboration', 'CRDT-based conflict resolution', 'Auto-save with version history', 'Role-based access control'],
-    highlights: 'Handles 10K+ concurrent users with sub-100ms latency. Reduced sync conflicts by 95% using CRDTs.',
+    title: 'SkySight',
+    description:
+      'A multimodal deep learning framework that detects people reliably in bad weather and low light, combining weather-enhanced RGB imagery with thermal infrared input and a YOLO-based detector.',
+    image: '',
+    tech: ['Python', 'Deep Learning', 'YOLO', 'Computer Vision', 'TensorRT', 'TensorFlow Lite'],
+    github: '',
+    demo: '',
+    date: 'Aug 2026 – Present',
+    role: 'Final Year Project · Group',
+    features: [
+      'Feature enhancement step for weather-degraded RGB images',
+      'Thermal infrared fusion with a YOLO-based detector',
+      'Synthetic weather augmentation and small-object detection',
+      'Quantization and edge deployment for real-time, offline inference',
+    ],
+    highlights:
+      'Targets reliable people detection in adverse weather and low-light conditions with real-time edge inference.',
+    category: 'AI / Computer Vision',
+  },
+  {
+    title: 'Tea Factory Management Platform',
+    description:
+      'A platform for a tea-leaf factory split into 10 microservices behind an API gateway, covering face-verified attendance, lorry trips and leaf weighing, double-entry accounting, inventory and live monitoring.',
+    image: '',
+    tech: [
+      'NestJS',
+      'TypeScript',
+      'Prisma',
+      'Supabase PostgreSQL',
+      'Redis',
+      'React Native',
+      'GitHub Actions',
+      'PySide6',
+    ],
+    github: 'https://github.com/PrabathSamarasinghe/Factory-Management',
+    demo: '',
+    date: 'Mar 2026 – Present',
+    role: 'Individual',
+    features: [
+      '10 microservices behind an API gateway with a pnpm/Turborepo monorepo',
+      'JWT auth, RBAC, maker-checker approvals and field-level encryption',
+      'Outbox pattern for reliable events and full audit logs',
+      'CI with CodeQL and dependency scanning',
+    ],
+    highlights:
+      'Security-first, event-driven architecture with a Prisma schema per service on Supabase PostgreSQL.',
+    category: 'Full Stack / Microservices',
+  },
+  {
+    title: 'Library Management System',
+    description:
+      'A full-stack system built with microservices and micro-frontends: an API gateway in front of book, borrowing and user services, with four Single-SPA micro-frontends and AWS Cognito authentication.',
+    image: '',
+    tech: [
+      'Single-SPA',
+      'React',
+      'TypeScript',
+      'GraphQL',
+      'Node.js',
+      'Express.js',
+      'Apollo Server',
+      'Prisma ORM',
+      'AWS Cognito',
+      'Jest',
+    ],
+    github: 'https://github.com/PrabathSamarasinghe/LMS.git',
+    demo: '',
+    date: 'Jun 2026 – Present',
+    role: 'Individual',
+    features: [
+      'API gateway over book, borrowing and user microservices',
+      'Search and filters, due dates and overdue fines',
+      'Four Single-SPA micro-frontends: admin, librarian, member, login',
+      'Sign-in via AWS Cognito with GraphQL, Prisma and Jest tests',
+    ],
+    highlights:
+      'Demonstrates a micro-frontend + microservice architecture with a real API gateway and managed auth.',
+    category: 'Full Stack / Micro-frontends',
+  },
+  {
+    title: 'NextSalesApp',
+    description:
+      'A business management system that handles PDF invoices, sales charts, customer records and stock tracking with low-stock alerts, plus scheduled email reports.',
+    image: '',
+    tech: ['Next.js', 'MongoDB', 'Tailwind CSS', 'JWT', 'Nodemailer', 'Vercel'],
+    github: 'https://github.com/PrabathSamarasinghe/NextSalesApp.git',
+    demo: '',
+    date: 'Dec 2025',
+    role: 'Individual',
+    features: [
+      'PDF invoices, sales charts and customer records',
+      'Stock tracking with low-stock alerts',
+      'Scheduled email reports through Nodemailer',
+      'JWT and cookie-based access protection',
+    ],
+    highlights:
+      'Currently migrating the backend to Spring Boot and PostgreSQL.',
     category: 'Full Stack',
   },
   {
-    title: 'NeuralSearch API',
-    description: 'An AI-powered semantic search engine that uses transformer embeddings to deliver context-aware search results with 98% relevance accuracy.',
-    image: 'https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800',
-    tech: ['Python', 'FastAPI', 'PyTorch', 'Elasticsearch', 'Docker', 'Kubernetes'],
-    github: 'https://github.com/alexchen/neuralsearch',
-    demo: 'https://neuralsearch.io',
-    features: ['Semantic search with BERT embeddings', 'Auto-indexing pipeline', 'Multi-language support', 'REST API with rate limiting'],
-    highlights: '98% relevance accuracy. Processes 1M+ documents with <50ms query time. 99.9% uptime.',
-    category: 'AI / Backend',
-  },
-  {
-    title: 'DevMetrics Dashboard',
-    description: 'A comprehensive developer analytics platform that aggregates data from GitHub, Jira, and CI/CD pipelines to provide actionable engineering insights.',
-    image: 'https://images.pexels.com/photos/669615/pexels-photo-669615.jpeg?auto=compress&cs=tinysrgb&w=800',
-    tech: ['Next.js', 'TypeScript', 'D3.js', 'GraphQL', 'PostgreSQL', 'Vercel'],
-    github: 'https://github.com/alexchen/devmetrics',
-    demo: 'https://devmetrics.app',
-    features: ['Real-time dashboards', 'Custom metric builder', 'Team analytics', 'Automated reporting'],
-    highlights: 'Used by 200+ engineering teams. Reduced sprint planning time by 40%.',
-    category: 'Full Stack / SaaS',
-  },
-  {
-    title: 'SecureVault CLI',
-    description: 'An open-source, end-to-end encrypted secrets management tool for development teams with zero-knowledge architecture.',
-    image: 'https://images.pexels.com/photos/60504/pexels-photo-60504.jpeg?auto=compress&cs=tinysrgb&w=800',
-    tech: ['Go', 'gRPC', 'SQLite', 'AES-256', 'Docker'],
-    github: 'https://github.com/alexchen/securevault',
+    title: 'HireLanka',
+    description:
+      'A vehicle booking platform built on the MERN stack with role-based access, vehicle and booking CRUD, and an admin analytics dashboard powered by Chart.js.',
+    image: '',
+    tech: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Chart.js', 'JWT', 'Cloudinary'],
+    github: 'https://github.com/Pamudu2002/Quick-Tour.git',
     demo: '',
-    features: ['Zero-knowledge encryption', 'Team sharing with RBAC', 'CLI & API access', 'Audit logging'],
-    highlights: '2.5K+ GitHub stars. Featured in Go Weekly newsletter. Used by 500+ teams.',
-    category: 'Open Source / DevOps',
+    date: 'Apr 2025',
+    role: 'Group',
+    features: [
+      'Role-based access with JWT and cookies',
+      'Vehicle and booking CRUD',
+      'Admin analytics page using Chart.js',
+      'Cloudinary image uploads',
+    ],
+    highlights:
+      'End-to-end MERN booking flow with an admin analytics dashboard.',
+    category: 'Full Stack / MERN',
+  },
+  {
+    title: 'Spirit11',
+    description:
+      'A cricket player auction web application built as a group project, with a chatbot, an admin panel and secure authentication. Users participate in player auctions while admins manage the platform and users efficiently.',
+    image: '',
+    tech: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Chatbot'],
+    github: '',
+    demo: '',
+    date: 'Apr 2025',
+    role: 'Group',
+    features: [
+      'Player auctions with secure user interactions',
+      '“Chat with Spiriter” chatbot',
+      'Admin panel for managing the platform and users',
+      'Authentication and protected routes',
+    ],
+    highlights:
+      'Auction platform combining a chatbot, admin management and authentication.',
+    category: 'Full Stack / MERN',
+  },
+  {
+    title: 'DewTea',
+    description:
+      'A tea-selling e-commerce platform built on the MERN stack, with email notifications for admin site changes, product updates and additions. Users can add items to a wishlist, track orders and receive status updates, while admins manage users and view sales reports.',
+    image: '',
+    tech: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Nodemailer'],
+    github: '',
+    demo: '',
+    date: 'Feb 2025',
+    role: '',
+    features: [
+      'Email notifications for admin changes and product updates',
+      'Wishlist, order tracking and status updates',
+      'Admin user management (suspend, remove, dismiss)',
+      'Sales reports with item counts and revenue',
+    ],
+    highlights:
+      'Full MERN e-commerce flow with automated admin notifications and sales reporting.',
+    category: 'Full Stack / E-commerce',
+  },
+  {
+    title: 'E-commerce Platform',
+    description:
+      'An e-commerce platform where I built the front-end and back-end features for the cart summary, product page and checkout, integrating the cart system and handling order processing for a seamless purchase experience.',
+    image: '',
+    tech: ['Next.js', 'MySQL', 'REST API'],
+    github: '',
+    demo: '',
+    date: 'Oct 2024',
+    role: '',
+    features: [
+      'Cart summary, product page and checkout features',
+      'Cart system and user interaction handling',
+      'Backend integration for order processing',
+      'Seamless, responsive purchase experience',
+    ],
+    highlights:
+      'End-to-end cart and checkout experience with backend order processing.',
+    category: 'Full Stack / E-commerce',
   },
 ];
 
 export const experience = [
   {
-    title: 'Senior Software Engineer',
-    company: 'TechCorp Inc.',
-    duration: '2022 - Present',
-    location: 'San Francisco, CA',
+    title: 'Software Engineering Intern',
+    company: 'GTN Tech — ESS Team',
+    duration: 'Nov 2025 – May 2026',
+    location: 'Sri Lanka',
     description: [
-      'Led the architecture and development of a microservices platform serving 5M+ daily active users',
-      'Reduced API response time by 60% through query optimization and caching strategies',
-      'Mentored a team of 4 junior engineers and established code review best practices',
-      'Implemented CI/CD pipelines reducing deployment time from 2 hours to 15 minutes',
+      'Worked on micro-frontends and microservices for enterprise applications in the ESS team.',
+      'Wrote APIs and database integrations, and used AWS services including Lambda.',
+      'Took part in an agile team and used Cursor AI as part of the day-to-day workflow.',
     ],
-    tech: ['React', 'Node.js', 'PostgreSQL', 'Redis', 'AWS', 'Docker', 'Kubernetes'],
+    tech: ['Micro-frontends', 'Microservices', 'Node.js', 'AWS Lambda', 'REST APIs', 'Cursor AI'],
   },
   {
-    title: 'Software Engineer',
-    company: 'StartupXYZ',
-    duration: '2020 - 2022',
-    location: 'New York, NY',
+    title: 'Software Developer (Part-Time)',
+    company: 'WIWIS AI — Startup',
+    duration: 'Feb 2025 – Jun 2025',
+    location: 'Sri Lanka',
     description: [
-      'Built and maintained the core product from MVP to production, growing from 0 to 100K users',
-      'Designed and implemented RESTful APIs handling 10K+ requests per minute',
-      'Developed real-time notification system using WebSockets and message queues',
-      'Improved test coverage from 45% to 92% across the entire codebase',
+      'Built full-stack web applications with other developers, focusing on responsive layouts and page performance.',
+      'Reviewed code and followed the team’s development standards.',
     ],
-    tech: ['React', 'TypeScript', 'Express.js', 'MongoDB', 'RabbitMQ', 'GCP'],
-  },
-  {
-    title: 'Junior Software Engineer',
-    company: 'DataFlow Systems',
-    duration: '2018 - 2020',
-    location: 'Austin, TX',
-    description: [
-      'Developed data processing pipelines handling 1TB+ of daily data',
-      'Built internal tools that automated 30+ hours of manual work per week',
-      'Contributed to the migration from monolith to microservices architecture',
-    ],
-    tech: ['Python', 'Django', 'PostgreSQL', 'Apache Kafka', 'Docker'],
+    tech: ['React', 'Next.js', 'TypeScript', 'Full Stack'],
   },
 ];
 
-export const certifications = [
+export const education = [
   {
-    title: 'AWS Solutions Architect - Professional',
-    issuer: 'Amazon Web Services',
-    year: '2023',
-    badge: 'AWS',
+    institution: 'University of Moratuwa',
+    qualification: 'B.Sc. Eng. (Hons) in Computer Science & Engineering',
+    period: 'Feb 2023 – Present',
+    detail: 'Current GPA: 3.67 / 4.0',
+    badge: 'UoM',
   },
   {
-    title: 'Certified Kubernetes Administrator',
-    issuer: 'Cloud Native Computing Foundation',
-    year: '2023',
-    badge: 'CKA',
-  },
-  {
-    title: 'Google Cloud Professional Developer',
-    issuer: 'Google Cloud',
-    year: '2022',
-    badge: 'GCP',
-  },
-  {
-    title: 'Meta Frontend Developer Certificate',
-    issuer: 'Meta',
-    year: '2022',
-    badge: 'Meta',
+    institution: 'Trinity College Kandy',
+    qualification: 'GCE A/L 2021 — 3 A’s',
+    period: '2012 – 2021',
+    detail: 'Z-Score 2.2257 · Island Rank 425 · District Rank 21 · O/L 2017: 7 A’s, 1 B, 1 S',
+    badge: 'TCK',
   },
 ];
 
 export const achievements = [
-  { title: '1st Place', event: 'HackMIT 2023', description: 'Built an AI-powered code review tool' },
-  { title: 'Top 1%', event: 'LeetCode Global Ranking', description: 'Solved 1,500+ problems' },
-  { title: 'Speaker', event: 'ReactConf 2023', description: 'Talk on optimizing React performance at scale' },
-  { title: 'Open Source', event: '500+ Contributions', description: 'Active contributor to major open source projects' },
-  { title: 'Published', event: 'IEEE Paper', description: 'Research on distributed systems optimization' },
-  { title: 'Finalist', event: 'Google Code Jam 2022', description: 'Top 100 globally' },
+  {
+    title: 'Paper Accepted',
+    event: 'ICATC 2026',
+    description:
+      '“MERLIN-YOLO: A Parameter-Efficient Small-Object Detector for UAV Imagery”, University of Kelaniya',
+  },
+  {
+    title: '2nd Runners-Up',
+    event: 'SDG Youth Challenge 2026',
+    description: 'Team SkySight — ICBI, University of Kelaniya',
+  },
+  {
+    title: 'Top 10',
+    event: 'SpiritX 2025',
+    description: 'Team CodeMasters — MoraSpirit 360, University of Moratuwa',
+  },
+  {
+    title: 'Finalist',
+    event: 'DevQuest, CODEFEST 2024',
+    description: 'Tertiary Category, SLIIT',
+  },
+  {
+    title: 'Best Pillar Member',
+    event: 'MoraSpirit Special Projects',
+    description: 'Awarded December 2024',
+  },
+  {
+    title: 'Participant',
+    event: 'Ballerina Coding Challenge',
+    description: 'IEEE Student Branch & WSO2, Sep – Nov 2024',
+  },
+];
+
+export const leadership = [
+  {
+    role: 'Student Representative',
+    organization: 'Dept. of Computer Science & Engineering, University of Moratuwa',
+    period: 'Jan 2025 – May 2026',
+    description: 'Represented students of the CSE department and liaised with academic staff.',
+  },
+  {
+    role: 'Special Projects Pillar Member',
+    organization: 'MoraSpirit',
+    period: '2024 – 2026',
+    description: 'Contributed to special projects; received the Best Pillar Member Award (Dec 2024).',
+  },
+  {
+    role: 'Logistics Committee Leader',
+    organization: 'SLIoT Challenge 2025',
+    period: '2025',
+    description: 'Led logistics operations for the challenge.',
+  },
+  {
+    role: 'Logistics Committee Member',
+    organization: 'CSE 40 (2025)',
+    period: '2025',
+    description: 'Supported logistics planning and execution.',
+  },
+  {
+    role: 'Academic Pillar Member',
+    organization: 'ENIGMA 2024',
+    period: '2024',
+    description: 'Contributed to academic-pillar activities and events.',
+  },
+  {
+    role: 'Event Committees',
+    organization: 'CSE Hit the Grounds, Mavisuru, MoraXtream 9.0 & IEEE Xtream 18.0',
+    period: '2024 – 2026',
+    description:
+      'Served on organizing committees, including publicity, and performed at Mavisuru 2024.',
+  },
 ];
 
 export const githubStats = {
-  username: 'alexchen',
-  totalRepos: 47,
-  totalStars: 3200,
-  totalContributions: 2847,
-  streak: 156,
+  username: 'PrabathSamarasinghe',
+  name: 'Prabhath Samarasinghe',
+  avatar: '',
+  profileUrl: 'https://github.com/PrabathSamarasinghe',
+  totalRepos: 24,
+  totalStars: 0,
+  totalContributions: 0,
+  streak: 0,
   topLanguages: [
-    { name: 'TypeScript', percentage: 35 },
-    { name: 'JavaScript', percentage: 25 },
+    { name: 'TypeScript', percentage: 38 },
+    { name: 'JavaScript', percentage: 24 },
     { name: 'Python', percentage: 20 },
-    { name: 'Go', percentage: 12 },
-    { name: 'Rust', percentage: 8 },
+    { name: 'Java', percentage: 10 },
+    { name: 'Other', percentage: 8 },
   ],
   contributionData: generateContributionData(),
+  featuredProjects: [],
 };
 
 function generateContributionData() {
@@ -235,7 +426,9 @@ function generateContributionData() {
   for (let week = 0; week < 52; week++) {
     const weekData: Array<{ date: string; contributionCount: number }> = [];
     for (let day = 0; day < 7; day++) {
-      const rand = Math.random();
+      // Deterministic pseudo-pattern so the fallback graph is stable between renders.
+      const seed = (week * 7 + day) * 2654435761;
+      const rand = ((seed >>> 0) % 100) / 100;
       let count = 0;
       if (rand < 0.3) count = 0;
       else if (rand < 0.5) count = 1;
@@ -254,30 +447,3 @@ function generateContributionData() {
   }
   return data;
 }
-
-export const testimonials = [
-  {
-    name: 'Sarah Johnson',
-    role: 'VP of Engineering, TechCorp',
-    text: 'Alex is one of the most talented engineers I\'ve worked with. Their ability to architect complex systems while maintaining clean, readable code is exceptional. They consistently deliver beyond expectations.',
-    avatar: 'https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=100',
-  },
-  {
-    name: 'Michael Park',
-    role: 'CTO, StartupXYZ',
-    text: 'Alex was instrumental in scaling our product from MVP to 100K users. Their technical depth combined with strong communication skills made them an invaluable team member.',
-    avatar: 'https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=100',
-  },
-  {
-    name: 'Dr. Emily Zhang',
-    role: 'Professor, Stanford CS',
-    text: 'Alex\'s research on distributed systems optimization was groundbreaking. They have a rare combination of theoretical knowledge and practical engineering skills.',
-    avatar: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100',
-  },
-  {
-    name: 'David Kim',
-    role: 'Senior Engineer, Google',
-    text: 'I\'ve collaborated with Alex on several open source projects. Their code quality and attention to performance is top-notch. A true 10x engineer.',
-    avatar: 'https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=100',
-  },
-];

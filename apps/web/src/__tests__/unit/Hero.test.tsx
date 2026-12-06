@@ -1,4 +1,3 @@
-import React from 'react';
 import { render, screen } from '@testing-library/react';
 import Hero from '../../components/Hero';
 import { personalInfo } from '../../data/portfolio';
@@ -18,7 +17,7 @@ describe('Hero component', () => {
     const linkedin = screen.getByLabelText('LinkedIn');
     expect(linkedin).toHaveAttribute('href', personalInfo.linkedin);
 
-    const leetcode = screen.getByLabelText('LeetCode');
-    expect(leetcode).toHaveAttribute('href', personalInfo.leetcode);
+    const email = screen.getByLabelText('Email');
+    expect(email).toHaveAttribute('href', `mailto:${personalInfo.email}`);
   });
 });

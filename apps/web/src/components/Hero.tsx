@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Download, Github, Linkedin, ExternalLink, Code2 } from 'lucide-react';
+import { Download, Github, Linkedin, Mail, Code2 } from 'lucide-react';
 import { personalInfo } from '../data/portfolio';
 import { HeroConsts } from '../constants/constants'
 
@@ -83,7 +83,12 @@ export default function Hero() {
                 <Code2 size={18} />
                 {HeroConsts.viewProjects}
               </a>
-              <a href="#" className="btn-primary">
+              <a
+                href="/cv.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+              >
                 <Download size={18} />
                 {HeroConsts.downloadCV}
               </a>
@@ -112,13 +117,11 @@ export default function Hero() {
                 <Linkedin size={20} />
               </a>
               <a
-                href={personalInfo.leetcode}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={`mailto:${personalInfo.email}`}
                 className="p-3 rounded-lg border border-theme text-secondary hover:text-accent hover:border-accent transition-all"
-                aria-label="LeetCode"
+                aria-label="Email"
               >
-                <ExternalLink size={20} />
+                <Mail size={20} />
               </a>
             </div>
           </div>
@@ -153,13 +156,14 @@ export default function Hero() {
                   <span className="code-variable">skills</span>
                   <span>: </span>
                   <span>[</span>
+                  <span className="code-string">"TypeScript"</span>,{' '}
                   <span className="code-string">"React"</span>,{' '}
-                  <span className="code-string">"Node.js"</span>,{' '}
-                  <span className="code-string">"Python"</span>,
+                  <span className="code-string">"NestJS"</span>,
                 </div>
                 <div className="ml-8">
+                  <span className="code-string">"Python"</span>,{' '}
                   <span className="code-string">"AWS"</span>,{' '}
-                  <span className="code-string">"Docker"</span>],
+                  <span className="code-string">"YOLO"</span>],
                 </div>
                 <div className="ml-4">
                   <span className="code-variable">passion</span>

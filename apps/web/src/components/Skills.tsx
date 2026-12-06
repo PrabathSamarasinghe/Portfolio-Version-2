@@ -78,7 +78,7 @@ export default function Skills() {
           <div className="mt-16 glass-card p-8">
             <h3 className="text-lg font-semibold text-highlight mb-6">{SkillsConsts.techStackOverview}</h3>
             <div className="flex flex-wrap gap-2">
-              {[...skills.languages, ...skills.frontend, ...skills.backend, ...skills.databases, ...skills.tools].map((skill, i) => (
+              {[...skills.languages, ...skills.ai, ...skills.frontend, ...skills.backend, ...skills.databases, ...skills.tools].map((skill, i) => (
                 <span key={`${skill.name}-${i}`} className="skill-badge">
                   {skill.name}
                 </span>

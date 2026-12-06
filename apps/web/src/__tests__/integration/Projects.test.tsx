@@ -1,4 +1,3 @@
-import React from 'react';
 import { render, screen } from '@testing-library/react';
 
 // Mock the scroll animation hook so the projects render as visible in tests
@@ -14,7 +13,7 @@ describe('Projects component', () => {
     render(<Projects />);
 
     projects.forEach(p => {
-      expect(screen.getByText(p.title)).toBeInTheDocument();
+      expect(screen.getAllByText(p.title).length).toBeGreaterThan(0);
     });
 
     // verify that links for github/demo exist when provided
