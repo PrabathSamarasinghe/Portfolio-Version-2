@@ -31,9 +31,9 @@ export default function Contact() {
           </h2>
         </div>
 
-        <div className={`grid lg:grid-cols-2 gap-12 fade-in ${isVisible ? 'visible' : ''}`}>
+        <div className={`grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 fade-in ${isVisible ? 'visible' : ''}`}>
           {/* Contact info */}
-          <div className="space-y-8">
+          <div className="space-y-8 min-w-0">
             <div>
               <h3 className="text-2xl font-bold text-highlight mb-4">
                 {ContactConsts.headingText}
@@ -48,9 +48,9 @@ export default function Contact() {
                 <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center shrink-0">
                   <Mail size={18} className="text-accent" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs text-secondary">{ContactConsts.contactLabels.email}</p>
-                  <p className="text-highlight text-sm group-hover:text-accent transition-colors">{personalInfo.email}</p>
+                  <p className="text-highlight text-sm group-hover:text-accent transition-colors break-words">{personalInfo.email}</p>
                 </div>
               </a>
 
@@ -58,9 +58,9 @@ export default function Contact() {
                 <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center shrink-0">
                   <Phone size={18} className="text-accent" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs text-secondary">{ContactConsts.contactLabels.phone}</p>
-                  <p className="text-highlight text-sm group-hover:text-accent transition-colors">{personalInfo.phone}</p>
+                  <p className="text-highlight text-sm group-hover:text-accent transition-colors break-words">{personalInfo.phone}</p>
                 </div>
               </a>
 
@@ -68,9 +68,9 @@ export default function Contact() {
                 <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center shrink-0">
                   <MapPin size={18} className="text-accent" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs text-secondary">{ContactConsts.contactLabels.location}</p>
-                  <p className="text-highlight text-sm">{personalInfo.location}</p>
+                  <p className="text-highlight text-sm break-words">{personalInfo.location}</p>
                 </div>
               </div>
 
@@ -78,9 +78,9 @@ export default function Contact() {
                 <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center shrink-0">
                   <Clock size={18} className="text-accent" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs text-secondary">{ContactConsts.contactLabels.timezone}</p>
-                  <p className="text-highlight text-sm">{personalInfo.timezone}</p>
+                  <p className="text-highlight text-sm break-words">{personalInfo.timezone}</p>
                 </div>
               </div>
             </div>
@@ -113,7 +113,7 @@ export default function Contact() {
           </div>
 
           {/* Contact form */}
-          <div className="glass-card p-8">
+          <div className="glass-card p-6 sm:p-8 min-w-0">
             {submitted ? (
               <div className="flex flex-col items-center justify-center h-full py-12 text-center space-y-4">
                 <CheckCircle size={48} className="text-accent" />
