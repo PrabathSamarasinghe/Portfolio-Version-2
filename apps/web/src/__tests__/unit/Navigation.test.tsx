@@ -1,4 +1,3 @@
-import React from 'react';
 import { render, screen, fireEvent } from '@testing-library/react';
 import Navigation from '../../components/Navigation';
 import { ThemeProvider } from '../../context/ThemeContext';
