@@ -13,7 +13,7 @@ export default function Skills() {
   const currentSkills = skills[activeCategory as keyof typeof skills];
 
   return (
-    <section id="skills" className="py-24 relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
+    <section id="skills" className="relative" style={{ backgroundColor: 'var(--color-primary-light)' }}>
       <div className="max-w-7xl mx-auto px-6">
         <div className="section-heading" ref={ref}>
           <h2>

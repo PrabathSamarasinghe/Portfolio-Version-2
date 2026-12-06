@@ -1,18 +1,53 @@
+import { useState } from 'react';
 import { GraduationCap, FlaskConical, Lightbulb, Coffee } from 'lucide-react';
 import { aboutData, personalInfo } from '../data/portfolio';
 import { useScrollAnimation } from '../hooks/useAnimations';
+
+function AboutPortrait() {
+  const [failed, setFailed] = useState(false);
+  const showPhoto = Boolean(aboutData.photo) && !failed;
+  const initials = `${personalInfo.firstName[0] ?? ''}${personalInfo.lastName[0] ?? ''}`;
+
+  return (
+    <div className="w-56 h-56 sm:w-72 sm:h-72 rounded-full overflow-hidden border-2 border-theme bg-surface">
+      {showPhoto ? (
+        <img
+          src={aboutData.photo}
+          alt={`${personalInfo.name} portrait`}
+          className="w-full h-full object-cover"
+          loading="lazy"
+          onError={() => setFailed(true)}
+        />
+      ) : (
+        <div
+          className="w-full h-full flex items-center justify-center font-mono text-5xl font-bold text-accent"
+          style={{
+            background:
+              'linear-gradient(135deg, var(--color-primary-light), var(--color-primary-lighter))',
+          }}
+        >
+          {initials}
+        </div>
+      )}
+    </div>
+  );
+}
 
 export default function About() {
   const { ref, isVisible } = useScrollAnimation();
 
   return (
-    <section id="about" className="py-24 relative">
+    <section id="about" className=" relative">
       <div className="max-w-7xl mx-auto px-6">
         <div className="section-heading" ref={ref}>
           <h2>
             <span className="section-number">01.</span>
             About Me
           </h2>
+        </div>
+
+        <div className={`flex justify-center mb-12 fade-in ${isVisible ? 'visible' : ''}`}>
+          <AboutPortrait />
         </div>
 
         <div className={`grid lg:grid-cols-5 gap-12 fade-in ${isVisible ? 'visible' : ''}`}>

@@ -22,6 +22,8 @@ export const personalInfo = {
 };
 
 export const aboutData = {
+  photo: '/profile.jpg',
+
   bio: `I'm a final-year Computer Science & Engineering student at the University of Moratuwa with a strong interest in full-stack engineering, distributed systems and applied computer vision. During my six-month internship at GTN Tech I worked on micro-frontend and microservice applications, building APIs and cloud integrations on AWS.`,
 
   bio2: `Alongside engineering, I do computer vision research and have a paper on small-object detection in UAV imagery accepted at ICATC 2026. I enjoy working across the stack — from intuitive React interfaces to NestJS/Node services, databases and CI/CD — and I care about clean, maintainable code and systems that perform well under real-world constraints.`,
